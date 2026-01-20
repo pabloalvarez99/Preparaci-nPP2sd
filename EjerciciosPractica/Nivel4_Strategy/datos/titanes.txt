@@ -1,0 +1,7 @@
+fundador,Eren,15,260,100,85,Eldia,95
+colosal,Armin,60,500,85,60,Eldia,1200
+acorazado,Reiner,15,180,75,95,Marley,50
+bestia,Zeke,17,200,80,70,Marley,90
+hembra,Annie,14,150,70,75,Marley,85
+fundador,Ymir,13,120,90,80,Eldia,80
+colosal,Bertolt,60,480,82,55,Marley,1100

@@ -1,0 +1,15 @@
+fuego,Charizard,50,150,120,80,100,Ash,1500
+agua,Blastoise,48,145,105,120,78,Ash,200
+planta,Venusaur,47,140,100,100,80,Ash,95
+electrico,Pikachu,45,90,110,60,120,Ash,10000
+tierra,Sandslash,40,130,100,110,65,Brock,85
+fuego,Arcanine,42,135,115,80,95,Gary,1400
+agua,Gyarados,45,155,125,95,81,Misty,300
+planta,Exeggutor,38,120,95,85,55,Erika,80
+electrico,Raichu,43,100,120,70,110,Lt.Surge,15000
+tierra,Golem,41,140,110,130,45,Brock,95
+fuego,Ninetales,39,120,85,90,100,Blaine,1300
+agua,Lapras,44,185,85,95,60,Misty,250
+planta,Vileplume,36,110,85,95,50,Erika,75
+electrico,Jolteon,40,95,110,65,130,Gary,12000
+tierra,Rhydon,43,150,130,120,40,Giovanni,90

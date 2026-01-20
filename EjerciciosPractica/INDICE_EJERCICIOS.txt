@@ -1,0 +1,175 @@
+╔══════════════════════════════════════════════════════════════════╗
+║         PLAN DE PRÁCTICA POO JAVA - 60 EJERCICIOS                ║
+║              Preparación para Parcial PP2                        ║
+╚══════════════════════════════════════════════════════════════════╝
+
+ORDEN DE ESTUDIO RECOMENDADO:
+- Nivel 1 → Nivel 2 → Nivel 3 → Nivel 4 → Nivel 5 → Nivel 6
+- Cada nivel construye sobre los conceptos del anterior
+- No saltes niveles, la progresión es importante
+
+══════════════════════════════════════════════════════════════════
+NIVEL 1: FUNDAMENTOS POO (10 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel1_Fundamentos/
+
+Conceptos: Clases, objetos, encapsulación, herencia básica
+
+01. Persona           - Encapsulación, constructores, getters/setters
+02. Producto          - Métodos con lógica, validaciones
+03. CuentaBancaria    - Control de estado, validaciones
+04. Rectangulo        - Cálculos, comparaciones entre objetos
+05. Estudiante        - Arrays, promedios, estados
+06. Animales          - Herencia básica, override
+07. Empleados         - Herencia con cálculos diferentes por tipo
+08. Figuras           - Clases ABSTRACTAS, métodos abstractos
+09. Vehiculos         - Herencia con múltiples atributos
+10. Electrodomesticos - Atributos específicos por subclase
+
+══════════════════════════════════════════════════════════════════
+NIVEL 2: POLIMORFISMO Y COLECCIONES (10 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel2_Polimorfismo/
+
+Conceptos: ArrayList, polimorfismo, búsquedas, filtros
+
+11. PolimorfismoAnimales   - ArrayList polimórfico
+12. FigurasPolimorfismo    - Métodos con parámetros polimórficos
+13. Orquesta               - Colección polimórfica compleja
+14. Descuentos             - Comportamientos variables
+15. Notificaciones         - Múltiples implementaciones
+16. ProductosBusqueda      - Búsqueda en colecciones
+17. EstudiantesFiltrado    - Filtrado y ordenamiento
+18. EmpleadosNomina        - Agrupación y cálculos
+19. Pedidos                - Múltiples criterios de búsqueda
+20. InventarioCRUD         - CRUD completo con menú
+
+══════════════════════════════════════════════════════════════════
+NIVEL 3: INTERFACES Y FACTORY PATTERN (10 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel3_Factory/
+
+Conceptos: Interfaces, Factory Pattern, lectura de archivos
+
+21. InterfaceVolador       - Interface como contrato
+22. InterfacePagable       - Múltiples implementaciones de pago
+23. InterfaceExportable    - Exportación a múltiples formatos
+24. InterfaceOrdenable     - Ordenamiento personalizado
+25. InterfaceAlmacenable   - Interface + clase abstracta combinadas
+26. AnimalFactory          - Factory Pattern básico
+27. FiguraFactory          - Factory desde archivo TXT
+28. VehiculoFactory        - Factory desde CSV
+29. EmpleadoFactory        - Factory con lógica de negocio
+30. PizzaFactory           - Factory con composición
+
+Archivos de datos en: Nivel3_Factory/datos/
+
+══════════════════════════════════════════════════════════════════
+NIVEL 4: STRATEGY PATTERN (10 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel4_Strategy/
+
+Conceptos: Strategy Pattern, Singleton, algoritmos intercambiables
+
+31. OrdenamientoStrategy   - Strategy básico con algoritmos
+32. ImpuestoStrategy       - Cálculos financieros variables
+33. EnvioStrategy          - Cálculos con múltiples factores
+34. DescuentoStrategy      - Estrategias combinables
+35. AutenticacionStrategy  - Múltiples métodos de login
+36. PatoStrategy           - Objeto con múltiples strategies (clásico)
+37. PersonajeRPG           - Strategy con cambio dinámico en combate
+38. ReproductorStrategy    - Procesamiento de formatos
+39. CompresionStrategy     - Análisis y métricas
+40. TitanStrategy          - TIPO EXAMEN: Factory + Strategy
+
+Archivos de datos en: Nivel4_Strategy/datos/
+
+══════════════════════════════════════════════════════════════════
+NIVEL 5: VISITOR PATTERN (10 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel5_Visitor/
+
+Conceptos: Visitor Pattern, operaciones sobre jerarquías
+
+41. FiguraVisitor          - Visitor básico, área total
+42. EmpleadoVisitor        - Visitor con agrupaciones
+43. ArchivoVisitor         - Suma de tamaños, filtrado
+44. ProductoVisitor        - Cálculos de inventario
+45. AnimalVisitor          - Conteo y clasificación
+46. VehiculoMayorConsumo   - TIPO EXAMEN: Mayor por tipo
+47. HotelVisitor           - TIPO EXAMEN: Recaudación
+48. DinosaurioVisitor      - TIPO EXAMEN: Fórmulas específicas
+49. DocumentoMultiVisitor  - Múltiples visitors en secuencia
+50. FactoryVisitorIntegrado - Factory + Visitor completo
+
+Archivos de datos en: Nivel5_Visitor/datos/
+
+══════════════════════════════════════════════════════════════════
+NIVEL 6: EJERCICIOS TIPO EXAMEN (10 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel6_Examen/
+
+Conceptos: Integración de Factory + Strategy + Visitor
+
+51. Pokemon        - Sistema completo de Pokémon
+52. TiendaOnline   - E-commerce con productos y carrito
+53. Hospital       - Pacientes, doctores, tratamientos
+54. Universidad    - Estudiantes, cursos, calificaciones
+55. Zoologico      - Animales, hábitats, cuidadores
+56. Aerolinea      - Vuelos, aviones, reservaciones
+57. RPG            - Similar a Titanes (tu examen)
+58. Biblioteca     - Libros, préstamos, multas
+59. Restaurante    - Menú, pedidos, facturación
+60. Banco          - Cuentas, transacciones, intereses (FINAL)
+
+Archivos de datos en: Nivel6_Examen/datos/
+
+══════════════════════════════════════════════════════════════════
+ESTRUCTURA DE CADA EJERCICIO
+══════════════════════════════════════════════════════════════════
+
+Cada archivo .java contiene:
+1. Descripción del problema
+2. Instrucciones paso a paso
+3. Clases a crear con atributos y métodos
+4. Salida esperada de ejemplo
+5. TODOs indicando qué implementar
+
+══════════════════════════════════════════════════════════════════
+PATRONES DE DISEÑO A DOMINAR
+══════════════════════════════════════════════════════════════════
+
+1. FACTORY PATTERN
+   - Crear objetos sin especificar clase concreta
+   - Usar switch/case para decidir qué crear
+   - Cargar desde archivos
+
+2. STRATEGY PATTERN
+   - Interface que define comportamiento
+   - Múltiples implementaciones intercambiables
+   - Objeto tiene referencia a Strategy
+   - Puede cambiar en tiempo de ejecución
+   - Usar SINGLETON para estrategias sin estado
+
+3. VISITOR PATTERN
+   - Interface Visitor con visit() para cada tipo
+   - Clases tienen accept(Visitor v) que llama v.visit(this)
+   - Permite agregar operaciones sin modificar clases
+   - Útil para reportes, cálculos, estadísticas
+
+══════════════════════════════════════════════════════════════════
+CONSEJOS PARA EL EXAMEN
+══════════════════════════════════════════════════════════════════
+
+1. Lee TODO el enunciado antes de empezar
+2. Identifica qué patrón(es) necesitas
+3. Empieza por las clases base (abstractas)
+4. Luego las subclases concretas
+5. Después la Factory
+6. Luego las Strategies/Visitors
+7. Finalmente el Sistema/Main
+8. Prueba cada parte antes de continuar
+
+══════════════════════════════════════════════════════════════════
+¡BUENA SUERTE CON TU PREPARACIÓN!
+══════════════════════════════════════════════════════════════════

@@ -1,0 +1,8 @@
+circulo,rojo,5.0
+cuadrado,azul,4.0
+rectangulo,verde,6.0,3.0
+circulo,amarillo,3.0
+triangulo,naranja,5.0,4.0,5.0,5.0,6.0
+cuadrado,morado,7.0
+rectangulo,rosa,8.0,2.0
+circulo,negro,2.5

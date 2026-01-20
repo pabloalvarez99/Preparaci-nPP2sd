@@ -1,0 +1,10 @@
+montanarusa,El Dragon,24,3,150,Extrema,50,120,5
+carrusel,Carrusel Magico,30,5,30,Familiar,24,clasico
+aguarapidos,Rapidos Amazonas,12,8,80,Acuatica,500,15
+casaterror,Casa del Horror,10,15,60,Terror,4,20
+ruedafortuna,Rueda Gigante,48,12,40,Panoramica,60,20,4
+montanarusa,Tornado,20,2,180,Extrema,45,100,3
+carrusel,Caballitos Felices,20,4,25,Familiar,16,infantil
+aguarapidos,Splash Mountain,16,10,90,Acuatica,400,20
+casaterror,Zombie Attack,15,12,70,Terror,5,18
+ruedafortuna,Vista al Cielo,36,10,35,Panoramica,50,18,3

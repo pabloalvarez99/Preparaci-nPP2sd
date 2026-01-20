@@ -1,0 +1,10 @@
+VIN001,Toyota,Corolla,2023,25000,sedan,4
+VIN002,Honda,Civic,2022,24000,sedan,4
+VIN003,Ford,Explorer,2022,45000,suv,true,500
+VIN004,Jeep,Cherokee,2023,42000,suv,true,450
+VIN005,Chevrolet,Silverado,2023,38000,pickup,1.5,true
+VIN006,Ford,F150,2022,36000,pickup,1.2,false
+VIN007,Porsche,911,2023,120000,deportivo,320,450
+VIN008,Tesla,Model3,2024,55000,electrico,500,8
+VIN009,Nissan,Leaf,2023,35000,electrico,350,6
+VIN010,BMW,X5,2023,65000,suv,true,600
