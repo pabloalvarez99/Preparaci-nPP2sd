@@ -15,7 +15,7 @@ import java.util.ArrayList;
  *    - String getFormato()
  *    - String getRutaCompleta()
  *    - boolean esValido()
- *    - void comprimir()
+ *    - void comprimir() 
  *    - double getTamanioMB() // default method: getTamanioBytes() / (1024.0 * 1024.0)
  *
  * 2. Crear clase abstracta Documento implementa Almacenable:
