@@ -121,11 +121,14 @@ Conceptos: Interfaces, Factory Pattern, lectura de archivos
 157. InterfaceAuditable   - Usuario, pedido, config; log auditoría
 158. DispositivoFactory   - Bombillo, termostato, sensor; red IoT
 159. EmisionFactory       - Ingreso, gasto, transferencia; libro diario
+175. InterfacePersistible - toLinea, desdeLinea; repositorio
+176. SintomaFactory       - Dolor, fiebre, presión, sueño; historial salud
+177. TareaFactory         - Simple, recurrente, proyecto; lista tareas
 
 Archivos de datos en: Nivel3_Factory/datos/
 
 ══════════════════════════════════════════════════════════════════
-NIVEL 4: STRATEGY PATTERN (28 ejercicios)
+NIVEL 4: STRATEGY PATTERN (31 ejercicios)
 ══════════════════════════════════════════════════════════════════
 Carpeta: Nivel4_Strategy/
 
