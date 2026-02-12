@@ -1,0 +1,141 @@
+╔══════════════════════════════════════════════════════════════════╗
+║         PLAN DE PRÁCTICA C++ - 72 EJERCICIOS                     ║
+║              Desde cero hasta POO                                ║
+╚══════════════════════════════════════════════════════════════════╝
+
+ORDEN DE ESTUDIO RECOMENDADO:
+- Nivel 1 → Nivel 2 → Nivel 3 → Nivel 4 → Nivel 5 → Nivel 6
+- Cada nivel construye sobre los conceptos del anterior
+- No saltes niveles; la progresión es gradual
+
+══════════════════════════════════════════════════════════════════
+NIVEL 1: BÁSICOS (12 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel1_Basicos/
+
+Conceptos: Primer programa, variables, tipos, operadores, entrada/salida, constantes
+
+01. HolaMundo       - cout, main, compilar y ejecutar
+02. Variables       - int, double, char, bool; declarar e imprimir
+03. Operadores     - +, -, *, /, %, +=, -=; división entera vs real
+04. EntradaSalida  - cin, getline, leer nombre y edad
+05. TiposDatos     - sizeof, short, long, unsigned, literales
+06. Constantes     - const, convención MAYÚSCULAS, área círculo
+37. Precedencia    - Orden de operadores; * antes que +; paréntesis
+38. FormatoSalida  - setprecision, fixed, setw (iomanip)
+39. OperadoresLogicos - &&, ||, !; condiciones combinadas
+55. IncrementoDecremento - ++i vs i++; prefijo y sufijo
+56. OperadorTernario   - cond ? a : b; mayor, tipo por edad
+57. Casting           - static_cast; int/double, char/ASCII
+
+══════════════════════════════════════════════════════════════════
+NIVEL 2: CONTROL DE FLUJO (12 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel2_Control/
+
+Conceptos: if/else, switch, for, while, do-while, bucles anidados
+
+07. IfElse         - Edad: menor, adulto, adulto mayor
+08. Switch         - Menú 1-4: Sumar, Restar, Multiplicar, Salir
+09. For            - Del 1 al 10, pares, cuenta regresiva
+10. While          - Sumar números hasta 0
+11. DoWhile        - Pedir número 1-10 hasta válido
+12. Anidados       - Tabla 3x3, divisibles por 3
+40. NumeroMayor    - El mayor de tres números (if/else)
+41. TablaMultiplicar - Tabla del n (for); opcional 1 al 5
+42. ContadorDigitos - Contar dígitos de un entero (while)
+58. PositivoNegativo - Positivo / Negativo / Cero
+59. SumaPares       - Suma de pares de 1 a n (for)
+60. NumeroPrimo     - ¿Es primo? (for/while)
+
+══════════════════════════════════════════════════════════════════
+NIVEL 3: FUNCIONES, ARRAYS Y STRINGS (12 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel3_FuncionesArrays/
+
+Conceptos: Funciones, arrays fijos, std::string, paso por valor/referencia, std::vector
+
+13. FuncionSimple   - suma(a,b), saludar(); llamadas
+14. ArrayBasico     - int arr[5], recorrer, suma, modificar
+15. StringBasico    - std::string, +, .size(), comparar
+16. PasoPorValor    - porValor vs porReferencia; intercambiar
+17. ArrayYFuncion   - Pasar array a función, sumaArray, duplicar
+18. VectorSTL      - std::vector, push_back, size, front, back
+43. MaximoArray     - Función maximo/minimo de un array
+44. StringMetodos   - substr, find, empty, clear
+45. VectorRecorrer - for por índices y for range; suma
+61. PromedioArray   - Función promedio(arr, tam)
+62. ReverseString  - Invertir string; rbegin/rend
+63. VectorOrdenar  - std::sort; ascendente/descendente
+
+══════════════════════════════════════════════════════════════════
+NIVEL 4: PUNTEROS Y REFERENCIAS (12 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel4_Punteros/
+
+Conceptos: Punteros, aritmética, referencias, new/delete, puntero a función, const
+
+19. PunteroBasico    - int* p = &x; *p; modificar mediante puntero
+20. PunteroYArray   - Recorrer array con puntero; (p+3)-p
+21. Referencias     - int& ref = a; intercambiar(x,y)
+22. MemoriaDinamica - new int, new int[], delete, delete[]
+23. PunteroAFuncion - int (*pf)(int); llamar duplicar/triplicar
+24. PunteroConst    - const int* vs int* const
+46. SwapPunteros   - swap(int* pa, int* pb) vs swapRef(int&, int&)
+47. ArrayDinamico  - new int[n] con n leído; promedio; delete[]
+48. PunteroNulo    - nullptr, comprobar antes de usar, evitar doble delete
+64. PunteroAStruct - ptr->x; struct Punto
+65. ResizeDinamico  - Nuevo array, copiar, delete viejo
+66. PunteroConstCorrecto - const int*; int* const; función const int*
+
+══════════════════════════════════════════════════════════════════
+NIVEL 5: CLASES Y OBJETOS (12 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel5_Clases/
+
+Conceptos: class, constructores, private/getters/setters, métodos, sobrecarga, vector en clase
+
+25. ClaseSimple     - class Punto { x, y }; usar en main
+26. Constructores   - Por defecto y con parámetros
+27. Encapsulacion   - private, getNombre, setEdad (validación)
+28. Metodos         - area(), perimetro(), escalar() en Rectangulo
+29. Sobrecarga      - suma(int,int), suma(double,double); operator<<
+30. ClaseConVector  - ListaNumeros con std::vector<int>, agregar, suma
+49. Destructor      - ~Buffer(); delete[] en destructor
+50. CopiaConstructor - Constructor de copia; copia profunda
+51. MiembroStatic   - static contador; getContador()
+67. This            - this->; return *this; encadenar
+68. Amigo           - friend void mostrar(Secreto&)
+69. ListaDeObjetos  - vector<Producto>; total
+
+══════════════════════════════════════════════════════════════════
+NIVEL 6: POO AVANZADO (12 ejercicios)
+══════════════════════════════════════════════════════════════════
+Carpeta: Nivel6_POO_Avanzado/
+
+Conceptos: Herencia, virtual, override, clase abstracta, destructor virtual, polimorfismo
+
+31. HerenciaSimple   - Animal, Perro : public Animal; hablar()
+32. Polimorfismo     - virtual hablar(); Animal* a = new Perro(); a->hablar()
+33. ClaseAbstracta   - Figura con area() = 0; Rectangulo, Circulo
+34. DestructorVirtual - ~Base() virtual; delete base* a derivada
+35. ListaPolimorfica - vector<Animal*>, recorrer y hablar(), delete
+36. Integrador      - Forma, Rectangulo, Circulo; área total
+52. HerenciaMultiple - Vehiculo, Coche, Moto; describir()
+53. ClaseConcreta   - ICalculadora (abstracta), Sumadora, Restadora
+54. FactorySimple  - crearForma('R'/'C', ...) devuelve Forma*
+70. ConstructorHerencia - Derivada(...) : Base(i), nombre(n)
+71. OverrideFinal  - override; final (no más overrides)
+72. SistemaFormas  - Forma, Rect, Circulo, Triangulo; área y perímetro total
+
+══════════════════════════════════════════════════════════════════
+COMPILACIÓN (ejemplos)
+══════════════════════════════════════════════════════════════════
+  g++ -std=c++17 -o Ejercicio01 Ejercicio01_HolaMundo.cpp
+  ./Ejercicio01
+
+  En Windows (cmd): Ejercicio01.exe
+
+══════════════════════════════════════════════════════════════════
+FIN DEL ÍNDICE
+══════════════════════════════════════════════════════════════════

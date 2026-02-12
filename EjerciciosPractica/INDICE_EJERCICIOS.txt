@@ -1,5 +1,5 @@
 ╔══════════════════════════════════════════════════════════════════╗
-║         PLAN DE PRÁCTICA POO JAVA - 186 EJERCICIOS                ║
+║         PLAN DE PRÁCTICA POO JAVA - 258 EJERCICIOS                 ║
 ║              Preparación para Parcial PP2                        ║
 ╚══════════════════════════════════════════════════════════════════╝
 
@@ -9,7 +9,7 @@ ORDEN DE ESTUDIO RECOMENDADO:
 - No saltes niveles, la progresión es importante
 
 ══════════════════════════════════════════════════════════════════
-NIVEL 1: FUNDAMENTOS POO (31 ejercicios)
+NIVEL 1: FUNDAMENTOS POO (43 ejercicios)
 ══════════════════════════════════════════════════════════════════
 Carpeta: Nivel1_Fundamentos/
 
@@ -46,9 +46,21 @@ Conceptos: Clases, objetos, encapsulación, herencia básica
 169. Vector          - 2D, magnitud, suma, producto punto, normalizar
 170. Rango           - Intervalo [min,max], contiene, intersección, unión
 171. Palindromo      - esPalindromo, normalizar, invertir
+187. Estadisticas   - Promedio, min, max, mediana, moda, desv. estándar
+188. Coordenada     - Lat/long, hemisferio, distancia Haversine
+189. Descuento      - Porcentaje/fijo, monto final
+205. Matriz        - Suma fila/col, diagonal, simétrica
+206. Fraccion      - Sumar, restar, multiplicar, dividir
+207. TarjetaCredito - Número enmascarado, límite, cargar/pagar
+223. Reloj           - 24h, avanzar/retroceder seg, segundos desde medianoche
+224. Polinomio       - Evaluar, sumar, derivar
+225. ContadorPalabras - Cantidad, frecuencia, palabra más larga
+241. Conjunto        - Sin repetidos, unión, intersección
+242. Punto           - 2D, distancia, trasladar, cuadrante
+243. Cola            - FIFO, encolar, desencolar
 
 ══════════════════════════════════════════════════════════════════
-NIVEL 2: POLIMORFISMO Y COLECCIONES (31 ejercicios)
+NIVEL 2: POLIMORFISMO Y COLECCIONES (43 ejercicios)
 ══════════════════════════════════════════════════════════════════
 Carpeta: Nivel2_Polimorfismo/
 
@@ -85,9 +97,21 @@ Conceptos: ArrayList, polimorfismo, búsquedas, filtros
 172. Alerta               - Email, SMS, push, sonido; centro alertas
 173. Impuesto             - IVA, IRPF, timbre; declaración
 174. Entrega              - Correo, mensajería, retiro; gestor entregas
+190. Estado               - Borrador, revisión, aprobado; workflow
+191. Sensor               - Temperatura, humedad, presión; red sensores
+192. Pago                 - Efectivo, tarjeta, wallet; caja
+208. Notificacion         - Email, SMS, push, in-app; notificador
+209. Almacen              - Ítem estándar, perecedero, frágil; costo envío
+210. Reporte              - Texto, HTML, CSV; generador
+226. Plugin                - Traductor, resumen, validación; host
+227. Comando               - Echo, suma, listar, salir; intérprete
+228. Filtro                - Pares, mayores, rango, únicos; pipeline
+244. Exportador            - Tabla a texto, HTML, CSV
+245. Transformador         - Mayúsculas, invertir, pipeline
+246. Alarma                - Sonido, visual, notificación; sistema
 
 ══════════════════════════════════════════════════════════════════
-NIVEL 3: INTERFACES Y FACTORY PATTERN (31 ejercicios)
+NIVEL 3: INTERFACES Y FACTORY PATTERN (43 ejercicios)
 ══════════════════════════════════════════════════════════════════
 Carpeta: Nivel3_Factory/
 
@@ -124,11 +148,23 @@ Conceptos: Interfaces, Factory Pattern, lectura de archivos
 175. InterfacePersistible - toLinea, desdeLinea; repositorio
 176. SintomaFactory       - Dolor, fiebre, presión, sueño; historial salud
 177. TareaFactory         - Simple, recurrente, proyecto; lista tareas
+193. InterfaceComparable - Ordenable, ordenar por criterio
+194. RegistroFactory     - Log DEBUG/INFO/WARN/ERROR; buffer log
+195. ComandoFactory      - ayuda, salir, listar, sumar, echo; intérprete
+211. ConfigFactory       - Secciones clave=valor desde string
+212. EventoFactory        - Reunión, cumple, llamada desde string
+213. ValidacionFactory   - Longitud, email, numérico, rango; formulario
+229. MensajeFactory      - Email, SMS, urgente; buzón prioridad
+230. FiguraFactory       - Círculo, rectángulo, triángulo; área total
+231. TransaccionFactory  - Depósito, retiro, transferencia; balance
+247. UsuarioFactory      - Admin, editor, lector; repositorio
+248. LogFactory          - DEBUG, INFO, WARN, ERROR; buffer
+249. TareaFactory        - Simple, con fecha, recurrente; lista
 
 Archivos de datos en: Nivel3_Factory/datos/
 
 ══════════════════════════════════════════════════════════════════
-NIVEL 4: STRATEGY PATTERN (31 ejercicios)
+NIVEL 4: STRATEGY PATTERN (43 ejercicios)
 ══════════════════════════════════════════════════════════════════
 Carpeta: Nivel4_Strategy/
 
@@ -162,11 +198,26 @@ Conceptos: Strategy Pattern, Singleton, algoritmos intercambiables
 160. RedondeoStrategy    - Entero, decimales, piso, techo
 161. ComparacionStrategy - Ordenar por nombre, edad, salario
 162. RespaldoStrategy     - Local, nube, email (simulado)
+178. FormatoNumeroStrategy - Moneda, porcentaje, decimal, científico
+179. AutenticacionStrategy - Password, PIN, token, SSO
+180. LimitadorStrategy    - Rate limit fijo, ventana, burst
+196. EncriptacionStrategy - César, invertir, Base64, XOR
+197. ImpresionStrategy    - Simple, caja, numerado, HTML, JSON
+198. CalculadoraStrategy  - Suma, resta, mult, div, potencia, módulo
+214. CompresionStrategy  - Sin compresión, RLE, prefijo; compresor
+215. AuthStrategy        - Password, token, biométrico; autenticador
+216. AlmacenamientoStrategy - Memoria, archivo; repositorio
+232. FormatoFechaStrategy - Corto, largo, ISO, USA
+233. SortStrategy         - Burbuja, selección, inserción
+234. ExportStrategy       - CSV, JSON, XML, líneas
+250. ValidacionStrategy   - Longitud, numérico, email, no vacío
+251. DescuentoStrategy   - Sin, porcentaje, fijo, Nx1
+252. SerializacionStrategy - JSON, CSV, KV; Dato
 
 Archivos de datos en: Nivel4_Strategy/datos/
 
 ══════════════════════════════════════════════════════════════════
-NIVEL 5: VISITOR PATTERN (28 ejercicios)
+NIVEL 5: VISITOR PATTERN (43 ejercicios)
 ══════════════════════════════════════════════════════════════════
 Carpeta: Nivel5_Visitor/
 
@@ -200,11 +251,26 @@ Conceptos: Visitor Pattern, operaciones sobre jerarquías
 163. CursoVisitor        - Presencial, online, híbrido; duración
 164. ActivoVisitor       - Fijo, inventario, intangible; valor libros
 165. LogVisitor          - Info, error, warning; por nivel y origen
+181. FacturaVisitor      - Contado, crédito, exportación; cobrado/pendiente
+182. EmpleadoVisitor     - Tiempo completo, medio, contrato; planilla
+183. ContenidoVisitor    - Página, post, media; CMS palabras
+199. VehiculoVisitor     - Auto, SUV, camión, moto; flota consumo
+200. NodoVisitor         - Árbol nodos, hojas, profundidad
+201. InventarioVisitor   - Consumible, equipable, clave; valor/peso
+217. DocumentoVisitor    - Párrafo, imagen, tabla; palabras, HTML
+218. ExpresionVisitor    - Número, suma, resta, mult; evaluar, imprimir
+219. RedVisitor          - Nodo, enlace, servidor; ancho banda
+235. MenuVisitor         - Ítem, submenú, separador; contar, rutas
+236. ArchivoVisitor      - Archivo, carpeta; tamaño, extensión
+237. FormularioVisitor   - Texto, número, checkbox, select; validar
+253. ArbolVisitor        - Árbol binario; suma, altura, hojas, in-orden
+254. ComandoVisitor      - Asignación, impresión, secuencia; ejecutar
+255. RecursoVisitor      - Archivo, carpeta, enlace; tamaño, rutas
 
 Archivos de datos en: Nivel5_Visitor/datos/
 
 ══════════════════════════════════════════════════════════════════
-NIVEL 6: EJERCICIOS TIPO EXAMEN (28 ejercicios)
+NIVEL 6: EJERCICIOS TIPO EXAMEN (43 ejercicios)
 ══════════════════════════════════════════════════════════════════
 Carpeta: Nivel6_Examen/
 
@@ -238,6 +304,21 @@ Conceptos: Integración de Factory + Strategy + Visitor
 166. Farmacia     - Medicamentos, recetas, descuento, visitor
 167. Cine         - Entradas, promos, visitor recaudación
 168. Concesionaria - Vehículos, financiamiento, visitor stock
+184. Hotel        - Habitaciones, temporada, visitor ingresos
+185. Universidad  - Cursos, becas, visitor aranceles
+186. Transporte  - Fletes, seguro, visitor costos
+202. Seguros     - Pólizas, pago, visitor prima/cobertura
+203. Restaurante - Platos, propina, visitor ingresos
+204. Gimnasio    - Socios, planes, descuento, visitor
+220. Biblioteca  - Recursos, préstamos, multa, visitor
+221. Hospital    - Pacientes, turnos, descuento, visitor
+222. Universidad - Alumnos, becas, aranceles, visitor
+238. Tienda     - Productos, categorías, descuento, visitor
+239. Aeropuerto - Pasajeros, tarifas, recargo, visitor
+240. Clinica    - Turnos, especialidades, bonificación, visitor
+256. Banco      - Cuentas, comisión, interés, visitor
+257. Hotel      - Habitaciones, temporada, visitor ingresos
+258. Escuela    - Alumnos, matrícula, beca, visitor
 
 Archivos de datos en: Nivel6_Examen/datos/
 

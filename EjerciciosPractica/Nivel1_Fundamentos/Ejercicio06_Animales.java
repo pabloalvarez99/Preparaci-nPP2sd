@@ -12,7 +12,7 @@ package Nivel1_Fundamentos;
  *    - Atributos protegidos: nombre, edad
  *    - Constructor con parámetros
  *    - Getters
- *    - Método hacerSonido() que imprime "..."
+ *    - Método hacerSonido() que imprime "...""
  *    - Método describir() que imprime nombre y edad
  *
  * 2. Crear subclase Perro que:
