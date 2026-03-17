@@ -1,0 +1,48 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+bin/
+.settings/
+.classpath
+.project
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Rust
+target/
+Cargo.lock
+
+# TypeScript / Node
+node_modules/
+dist/
+*.js.map
+*.d.ts
+!*.config.d.ts
+tsconfig.tsbuildinfo
+
+# C++
+*.o
+*.obj
+*.exe
+*.out
+*.gch
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
