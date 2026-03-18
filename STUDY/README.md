@@ -13,8 +13,9 @@ Cubre desde fundamentos hasta patrones de diseno (Strategy, Visitor, Factory, Si
 modulos, errores, OOP, HTTP/APIs, stdlib, visualizacion, proyecto integrador.
 
 ### CPP/
-6 niveles con 72 ejercicios: basicos, control de flujo, funciones/arrays,
-punteros, clases, POO avanzado (herencia, polimorfismo, clases abstractas).
+12 temas progresivos: entorno/tipos basicos, variables/operadores, control de flujo,
+funciones, arrays/strings, punteros/referencias, structs/enums, clases/OOP,
+herencia/polimorfismo, templates/STL, errores/IO, proyecto integrador.
 
 ### RUST/
 12 temas progresivos: fundamentos, ownership/borrowing, structs/enums,
@@ -27,5 +28,5 @@ funciones, arrays/tuplas/enums, interfaces/types, clases/OOP, generics,
 modulos, tipos avanzados, async/promises, proyecto integrador.
 
 ## SOLUCIONES/
-Contiene las soluciones para Python, Rust y TypeScript.
+Contiene las soluciones para Python, Rust, TypeScript y C++.
 Usalas solo despues de intentar resolver los ejercicios por tu cuenta.

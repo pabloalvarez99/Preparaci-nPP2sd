@@ -8,7 +8,7 @@ Repositorio de practica progresiva para aprender multiples lenguajes de programa
 |----------|---------|-------|--------|
 | **Java** | `STUDY/JAVA/` | POO, Patrones, Colecciones, Exámenes | Completo |
 | **Python** | `STUDY/PYTHON/` | 12 temas desde entorno hasta proyecto integrador | Completo |
-| **C++** | `STUDY/CPP/` | 6 niveles: basicos a POO avanzado (72 ejercicios) | Completo |
+| **C++** | `STUDY/CPP/` | 12 temas desde entorno hasta proyecto integrador | Completo |
 | **Rust** | `STUDY/RUST/` | 12 temas: fundamentos a concurrencia | Completo |
 | **TypeScript** | `STUDY/TYPESCRIPT/` | 12 temas desde cero hasta proyecto integrador | Completo |
 
@@ -18,10 +18,11 @@ Repositorio de practica progresiva para aprender multiples lenguajes de programa
 ├── STUDY/
 │   ├── JAVA/                    # Java completo (100+ ejercicios + proyectos)
 │   ├── PYTHON/                  # Python desde cero (12 temas)
-│   ├── CPP/                     # C++ desde basicos a POO (72 ejercicios)
+│   ├── CPP/                     # C++ desde cero (12 temas)
 │   ├── RUST/                    # Rust desde cero (12 temas)
 │   ├── TYPESCRIPT/              # TypeScript desde cero (12 temas)
 │   └── SOLUCIONES/              # Soluciones para autocorreccion
+│       ├── CPP/
 │       ├── PYTHON/
 │       ├── RUST/
 │       └── TYPESCRIPT/
