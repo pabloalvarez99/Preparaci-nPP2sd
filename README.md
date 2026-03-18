@@ -23,6 +23,7 @@ Repositorio de practica progresiva para aprender multiples lenguajes de programa
 │   ├── TYPESCRIPT/              # TypeScript desde cero (12 temas)
 │   └── SOLUCIONES/              # Soluciones para autocorreccion
 │       ├── CPP/
+│       ├── JAVA/
 │       ├── PYTHON/
 │       ├── RUST/
 │       └── TYPESCRIPT/

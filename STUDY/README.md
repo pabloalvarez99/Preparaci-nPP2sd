@@ -5,8 +5,9 @@ Directorio principal de estudio con ejercicios progresivos para 5 lenguajes.
 ## Lenguajes disponibles
 
 ### JAVA/
-Sistema completo con 100+ ejercicios, 5 proyectos, 5 examenes simulacro.
-Cubre desde fundamentos hasta patrones de diseno (Strategy, Visitor, Factory, Singleton).
+Sistema completo con 100+ ejercicios, 5 proyectos, examenes simulacro.
+Cubre desde fundamentos (01) hasta patrones de diseno (05), practica por tema/tipo,
+y proyectos completos. Soluciones disponibles para secciones 01-04.
 
 ### PYTHON/
 12 temas progresivos: entorno, tipos, control de flujo, funciones, archivos,
@@ -28,5 +29,5 @@ funciones, arrays/tuplas/enums, interfaces/types, clases/OOP, generics,
 modulos, tipos avanzados, async/promises, proyecto integrador.
 
 ## SOLUCIONES/
-Contiene las soluciones para Python, Rust, TypeScript y C++.
+Contiene las soluciones para Python, Rust, TypeScript, C++ y Java.
 Usalas solo despues de intentar resolver los ejercicios por tu cuenta.
