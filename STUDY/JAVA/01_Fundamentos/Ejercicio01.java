@@ -25,15 +25,20 @@
 public class Ejercicio01 {
     public static void main(String[] args) {
         // TODO: Imprime "Hola, mundo!"
+        System.out.println("Hola, mundo!");
 
         // TODO: Declara un int y asignale el valor 42
-
+        int x = 42;
         // TODO: Declara un double y asignale el valor 3.14
-
+        double y = 3.14;
         // TODO: Declara un boolean y asignale true
-
+        boolean z = true;
         // TODO: Declara un char y asignale 'A'
-
+        char c = 'A';
         // TODO: Imprime cada variable con su descripcion
+
+        System.out.print("Entero: " + x + 
+                        + "Decimal: \n" + y 
+                        + "")
     }
 }

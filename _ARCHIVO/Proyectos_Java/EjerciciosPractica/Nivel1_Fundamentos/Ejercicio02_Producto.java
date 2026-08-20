@@ -54,3 +54,10 @@ public class Ejercicio02_Producto {
 }
 
 // TODO: Crear clase Producto
+public class Producto{
+    private String codigo;
+    private String nombre;
+    private double precio;
+    private int stock;
+    public Producto(String codigo, String nombre;)
+}

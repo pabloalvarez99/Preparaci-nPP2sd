@@ -35,12 +35,49 @@ package Nivel1_Fundamentos;
  * ...
  */
 
-public class Ejercicio01_Persona {
-
-    public static void main(String[] args) {
-        // TODO: Implementar aquí
-
+public class Ejercicio01_Persona{
+    public static void main(String[] args){
+        System.out.println("Hola");
+    }
+    public class Persona {
+    // Atributos
+    private String nombre;
+    private String apellido;
+    private int edad;
+    private String dni;
+    // Constructor vacio
+    public Persona(){}
+    // Constructor con parametros
+    public Persona(String nombre, String apellido, int edad, String dni){
+        this.nombre = nombre;
+        this.apellido = apellido;
+        this.edad = edad;
+        this.dni = dni;
+    }
+    // Getters y Setters
+    public String getNombre(){return nombre;}
+    public String getApellido(){return apellido;}
+    public int getEdad(){return edad;}
+    public String getDni(){return dni;}
+    public void setNombre(String nombre){this.nombre = nombre;}
+    public void setApellido(String apellido){this.apellido = apellido;}
+    public void setEdad(int Edad){this.edad = edad;}
+    public void setDni(String dni){this.dni = dni;}
+    // Retorn string con todos los datos
+    public String toString() {
+        return "Persona [nombre=" + nombre + ", apellido=" + apellido + ",edad=" + edad + ", dni:" + dni + "]";
+        }
+    }
+    // Retorn boolean si es adulto
+    public boolean esAdulto() {
+        if (edad>=18){
+            return true;
+        }
+        return false;
+    }
+    // Retorna string nombre + apellido
+    public String getNombreCompleto() {
+        return nombre + apellido;
     }
 }
 
-// TODO: Crear clase Persona aquí o en archivo separado
